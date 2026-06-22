@@ -1,175 +1,205 @@
-# Hi, I'm Taneeshk Patel 👋
+<h1 align="center">Hi 👋, I'm Taneeshk Patel</h1>
 
-🎓 M.Sc. Data and Knowledge Engineering @ Otto-von-Guericke University Magdeburg
+<h3 align="center">
+M.Sc. Data & Knowledge Engineering Student | AI Engineer | Machine Learning Researcher
+</h3>
 
-I'm passionate about building AI systems that combine machine learning, large language models, data engineering, and automation to solve real-world problems.
+<p align="center">
+Building AI agents, machine learning systems, and data-driven products.
+</p>
 
-My work focuses on:
-
-* AI Agents & Agentic Workflows
-* Retrieval-Augmented Generation (RAG)
-* Natural Language Processing (NLP)
-* Speech AI & Automatic Speech Recognition
-* Knowledge Graphs
-* Data Engineering & Analytics
-* Workflow Automation
+<p align="center">
+🇩🇪 Magdeburg, Germany
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 About Me
 
-### Enterprise AI Agent Framework
+🎓 Master's Student in Data & Knowledge Engineering at Otto-von-Guericke University Magdeburg
 
-An extensible AI agent framework built using MCP, Retrieval-Augmented Generation, vector databases, and external tool integrations.
+🤖 Passionate about:
 
-**Highlights**
+- Artificial Intelligence
+- Machine Learning
+- Large Language Models
+- AI Agents
+- Retrieval-Augmented Generation (RAG)
+- Data Engineering
+- Knowledge Graphs
+- NLP & Speech AI
 
-* Multi-step agent workflows
-* Tool calling and orchestration
-* Document retrieval pipelines
-* Vector database integration
-* Enterprise-focused architecture
+💼 Currently seeking:
+
+- AI Engineer Werkstudent
+- Data Science Werkstudent
+- Machine Learning Engineer Werkstudent
+- Data Analyst Werkstudent
+
+---
+
+## 🔬 What I Do
+
+- Build AI agents using MCP and tool calling
+- Develop Retrieval-Augmented Generation systems
+- Fine-tune Machine Learning and NLP models
+- Design data pipelines and automation workflows
+- Create end-to-end AI products from idea to deployment
+
+---
+
+## 🏆 Highlights
+
+🥇 Smart India Hackathon National Winner
+
+📄 Research published at ICON-AI-SMT'25
+
+🎤 Built ASR systems for low-resource languages
+
+🤖 Developed production AI agents using RAG and MCP
+
+👥 Built an IELTS AI platform serving 400+ active users
+
+---
+
+## 🔭 Featured Projects
+
+### 🌍 Global Economic Events Knowledge Graph
+
+A large-scale knowledge graph built using GDELT data to identify relationships between countries, organizations, and economic events.
 
 **Tech Stack**
-Python • LLMs • MCP • RAG • Vector Databases • APIs
+Python • Neo4j • Knowledge Graphs • Data Engineering • NLP
 
 ---
 
-### Global Economic Events Knowledge Graph
+### 🤖 Enterprise AI Agent Framework
 
-A large-scale analytics platform built on GDELT data that maps relationships between countries, organizations, economic actors, and events.
+AI agents capable of:
 
-**Highlights**
+- Tool use
+- Document retrieval
+- Workflow automation
+- Multi-step reasoning
 
-* Knowledge graph construction
-* Neo4j graph database
-* Event relationship analysis
-* Trend detection
-* Interactive analytics dashboard
+Built using MCP, vector databases, and modern LLM architectures.
 
 **Tech Stack**
-Python • Neo4j • Graph Analytics • GDELT • Streamlit
+Python • RAG • MCP • Vector Databases • LLMs
 
 ---
 
-### ASR for Low-Resource Languages
+### 🏥 AI Healthcare Triage System
 
-Research project focused on improving speech recognition performance for underrepresented languages using transfer learning.
-
-**Highlights**
-
-* Fine-tuned Wav2Vec2-XLSR and Whisper
-* Gujarati and Bengali speech datasets
-* Domain adaptation techniques
-* Published research work
+Machine learning system that predicts patient risk levels and assists healthcare staff in prioritizing cases.
 
 **Tech Stack**
-PyTorch • Hugging Face • Wav2Vec2 • Whisper • NLP
+Python • Machine Learning • Healthcare Analytics
 
 ---
 
-### IELTS AI Practice Platform
+### 🎙️ Low-Resource Speech Recognition
 
-An AI-powered platform that helps users improve speaking and writing skills through automated evaluation and feedback.
-
-**Highlights**
-
-* 400+ active users
-* Automated scoring system
-* Speech and writing assessment
-* Full-stack deployment
+Research project focused on improving Automatic Speech Recognition for Gujarati and Bengali using Wav2Vec2-XLSR and Whisper.
 
 **Tech Stack**
-Next.js • Supabase • Gemini API • NLP
+PyTorch • Hugging Face • Wav2Vec2 • Whisper
 
 ---
 
-## 🛠 Technical Skills
+### 📚 IELTS AI Practice Platform
+
+Full-stack platform helping students prepare for IELTS examinations using AI-powered writing and speaking evaluation.
+
+**400+ Active Users**
+
+**Tech Stack**
+Next.js • Supabase • Gemini API
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,java,sql" />
+</p>
 
 ### AI & Machine Learning
 
-* PyTorch
-* Scikit-Learn
-* Hugging Face Transformers
-* Wav2Vec2
-* Whisper
-* Model Fine-Tuning
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch" />
+</p>
 
-### LLMs & AI Agents
-
-* Retrieval-Augmented Generation (RAG)
-* MCP Tool Integration
-* Prompt Engineering
-* Agentic AI Workflows
-* Vector Databases
+- Hugging Face Transformers
+- Scikit-Learn
+- Wav2Vec2
+- Whisper
+- RAG
+- MCP
+- AI Agents
 
 ### Data Engineering
 
-* SQL
-* Data Pipelines
-* ETL Workflows
-* Data Processing
-* Analytics
+- PostgreSQL
+- Vector Databases
+- Data Pipelines
+- ETL
+- Knowledge Graphs
 
-### Software Engineering
+### Web Development
 
-* Python
-* JavaScript
-* REST APIs
-* Git & GitHub
-* Linux
-* Docker
+<p>
+<img src="https://skillicons.dev/icons?i=nextjs,react,supabase" />
+</p>
 
-### Web Technologies
+### DevOps & Tools
 
-* Next.js
-* React
-* Supabase
-* Streamlit
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux" />
+</p>
 
 ---
 
-## 🏆 Achievements
+## 📈 GitHub Stats
 
-🥇 Smart India Hackathon — National Winner
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=taneeshk12&show_icons=true&theme=tokyonight" />
+</p>
 
-🏅 Best Project Award — TechExhibit'25
+<p align="center">
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=taneeshk12&theme=tokyonight" />
+</p>
 
-📚 Research shortlisted among Top 30 submissions from 136 papers across 8 countries at ICON-AI-SMT'25
-
-☁️ NPTEL Cloud Computing — Top 5% of Candidates
-
----
-
-## 📖 Research
-
-**Optimizing ASR for Low-Resource Languages: Fine-Tuning Wav2Vec2-XLSR for Gujarati**
-
-Research focused on improving speech recognition systems for low-resource languages through transfer learning and advanced fine-tuning techniques.
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taneeshk12&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
-## 🌱 Currently Exploring
+## 🌱 Currently Learning
 
-* Agentic AI Systems
-* GraphRAG
-* Knowledge Graphs
-* Multi-Agent Architectures
-* AI Automation Workflows
-* Data-Centric AI
+- Advanced Machine Learning
+- Knowledge Graph Engineering
+- Agentic AI Systems
+- MLOps
+- Data Engineering at Scale
 
 ---
 
 ## 📫 Connect With Me
 
-📍 Magdeburg, Germany
+💼 LinkedIn: www.linkedin.com/in/taneeshk-patel
 
-💼 LinkedIn: linkedin.com/in/taneeshk-patel
+🌐 Portfolio: https://taneeshkportfolio.vercel.app
 
-🌐 Portfolio: taneeshkportfolio.vercel.app
+📧 Email: taneeshkpatel0812@gmail.com
 
-📧 Email: [taneeshkpatel0812@gmail.com](mailto:taneeshkpatel0812@gmail.com)
+🐙 GitHub: https://github.com/taneeshk12
 
 ---
 
-*"Building practical AI systems that bridge research and real-world impact."*
+<p align="center">
+Building practical AI systems that solve real-world problems.
+</p>
