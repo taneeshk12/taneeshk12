@@ -64,6 +64,33 @@ Building AI agents, machine learning systems, and data-driven products.
 
 ## 🔭 Featured Projects
 
+### 🇩🇪 [Hörbar – German Listening & Vocab](https://github.com/taneeshk12/hoerbar)
+
+Chrome extension that turns German YouTube videos into listening-comprehension quizzes and vocabulary lists. Nouns come with der/die/das and the plural, plus English translations, and the saved list exports to Anki. LLM-powered via Groq, with no backend and privacy by design.
+
+**Tech Stack**
+JavaScript • Chrome Extensions (MV3) • LLMs • Groq API
+
+---
+
+### ⚡ [Electricity Market Germany](https://github.com/taneeshk12/electricity-market-germany)
+
+What drives electricity prices in Germany? Looks at renewables, demand and negative prices from 2023 to 2025 using SMARD data.
+
+**Tech Stack**
+Python • ETL • PostgreSQL (star schema) • SQL • Power BI
+
+---
+
+### 🚆 [DB Transfer Reliability](https://github.com/taneeshk12/db-transfer-reliability)
+
+Analysis of train delays and transfer reliability at Germany's major rail hubs.
+
+**Tech Stack**
+Python • Data Analysis
+
+---
+
 ### 🌍 Global Economic Events Knowledge Graph
 
 A large-scale knowledge graph built using GDELT data to identify relationships between countries, organizations, and economic events.
@@ -89,7 +116,7 @@ Python • RAG • MCP • Vector Databases • LLMs
 
 ---
 
-### 🏥 AI Healthcare Triage System
+### 🏥 [AI Healthcare Triage System](https://github.com/taneeshk12/AI_based_Hospital_Triage_System_Group-25)
 
 Machine learning system that predicts patient risk levels and assists healthcare staff in prioritizing cases.
 
