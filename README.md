@@ -23,7 +23,7 @@
 - 🥈 **2nd prize, MedTech & More Hackathon Magdeburg 2026** with CohortLens (team of 5)
 - 🥇 **National winner, Smart India Hackathon 2023** (1st place)
 - 🥇 **1st prize, TechExhibit-25**
-- 🔀 **[6 merged pull requests](https://github.com/kkirchheim/pytorch-ood/pulls?q=is%3Apr+author%3Ataneeshk12+is%3Amerged)** to [pytorch-ood](https://github.com/kkirchheim/pytorch-ood), an open-source PyTorch library for out-of-distribution detection
+- 🔀 **7 merged open-source pull requests:** [6 to pytorch-ood](https://github.com/kkirchheim/pytorch-ood/pulls?q=is%3Apr+author%3Ataneeshk12+is%3Amerged), a PyTorch library for out-of-distribution detection, and [1 to dbt-utils](https://github.com/dbt-labs/dbt-utils/pull/1231), dbt Labs' utility package for dbt (NULL tests for `deduplicate`)
 - 📄 **Publication:** "Optimizing ASR for Low-Resource Languages", ICON-AI-SMT'25 (top 30 of 136 teams from 8 countries)
 
 ## Experience
