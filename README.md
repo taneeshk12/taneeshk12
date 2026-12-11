@@ -66,7 +66,7 @@ A privacy-first research pre-screening tool. A researcher asks a question in pla
 | Project | What it is | Stack |
 |---|---|---|
 | [Aegis Intelligence](https://github.com/taneeshk12/aegis-intelligence) | Real-time geopolitical events (GDELT) streamed into a Neo4j knowledge graph, with Louvain communities, PageRank and anomaly detection | Python · Kafka · Neo4j · FastAPI · Docker Compose |
-| [HedgeBench](https://github.com/taneeshk12/hedgebench) | Reproducible benchmark for option-hedging strategies, from Black-Scholes to deep hedging, on simulated and real market data | Python · PyTorch · pytest |
+| [HedgeBench](https://github.com/taneeshk12/hedgebench) | Reproducible benchmark for option-hedging strategies, from Black-Scholes to deep hedging, on simulated and real market data. On PyPI: `pip install pyhedgebench` | Python · PyTorch · pytest |
 | [Quant Projects](https://github.com/taneeshk12/quant-projects) | Deep hedging and a Monte Carlo pricing engine, tested on 20 years of SPY/VIX data and 67 real Bitcoin options. [Live demo](https://taneeshk12.github.io/quant-projects/deep_hedging/demo/) | Python · PyTorch · NumPy |
 | [Hörbar](https://github.com/taneeshk12/hoerbar) | Chrome extension that turns German YouTube videos into listening quizzes and Anki-ready vocabulary (der/die/das, plurals) | JavaScript · Chrome MV3 · Groq |
 | [DB Transfer Reliability](https://github.com/taneeshk12/db-transfer-reliability) | How likely am I to miss my connection? Delay and transfer risk at six major German rail hubs (work in progress) | Python · PostgreSQL · Docker |
