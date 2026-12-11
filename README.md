@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm Taneeshk Patel 👋</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Taneeshk Patel: data and ML engineering. Data pipelines, knowledge graphs, ML benchmarks, AI agents." width="100%">
+</p>
+
+<h1 align="center">Hi, I'm Taneeshk 👋</h1>
 
 <p align="center">
   <b>M.Sc. Data &amp; Knowledge Engineering student at OVGU Magdeburg.</b><br>
@@ -63,6 +67,7 @@ A privacy-first research pre-screening tool. A researcher asks a question in pla
 |---|---|---|
 | [Aegis Intelligence](https://github.com/taneeshk12/Global-Intelligence-Dashboard) | Real-time geopolitical events (GDELT) streamed into a Neo4j knowledge graph, with Louvain communities, PageRank and anomaly detection | Python · Kafka · Neo4j · FastAPI · Docker Compose |
 | [HedgeBench](https://github.com/taneeshk12/hedgebench) | Reproducible benchmark for option-hedging strategies, from Black-Scholes to deep hedging, on simulated and real market data | Python · PyTorch · pytest |
+| [Quant Projects](https://github.com/taneeshk12/quant-projects) | Deep hedging and a Monte Carlo pricing engine, tested on 20 years of SPY/VIX data and 67 real Bitcoin options | Python · PyTorch · NumPy |
 | [Hörbar](https://github.com/taneeshk12/hoerbar) | Chrome extension that turns German YouTube videos into listening quizzes and Anki-ready vocabulary (der/die/das, plurals) | JavaScript · Chrome MV3 · Groq |
 | [DB Transfer Reliability](https://github.com/taneeshk12/db-transfer-reliability) | How likely am I to miss my connection? Delay and transfer risk at six major German rail hubs (work in progress) | Python · PostgreSQL · Docker |
 | [OmniHealth Diagnostics](https://github.com/taneeshk12/AI_based_Hospital_Triage_System_Group-25) | Multi-agent clinical triage prototype with a RAG symptom chatbot and SHAP explanations | Python · XGBoost · FAISS · Flask · React |
